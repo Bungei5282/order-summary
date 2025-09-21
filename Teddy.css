@@ -1,0 +1,66 @@
+body{
+    margin: 0;
+    padding: 0;
+    background: image();
+    font-family: poppins;
+}
+.container{
+    width: 40%;
+    margin: 30px auto;
+    height: 100vh;
+    border-radius: 20px;
+    background-color: hsl(225, 100%, 94%);
+}
+.img{
+    width: 100%;
+}
+img{
+    width: 100%;
+    border-radius: 20px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+h2{
+    text-align: center;
+}
+p{
+    text-align: center;
+    line-height: 170%;
+    margin-left: 70px;
+    margin-right: 70px;
+}
+.plan{
+    display: flex;
+    flex-direction: row;
+    background-color: #002730;
+    padding: 10px;
+    gap: 10px;
+    height: 65px;
+}
+.plan img{
+    width: 70px;
+}
+
+.plan h5{
+    text-align: center;
+
+}
+a{
+     text-align: right;
+}
+.proced{
+    margin: 30px auto;
+}
+
+/* If you want .proced h5 to have similar styling, use this: */
+.proced h5{
+    text-align: center;
+    background-color: blue;
+    border-radius: 10px;
+    height: 10px;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    border: 1px solid rgb(18, 18, 197);
+    color: white;
+}
